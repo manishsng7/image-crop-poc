@@ -1,0 +1,123 @@
+.App {
+  font-family: sans-serif;
+  text-align: center;
+  padding: 16px;
+}
+
+.workspace {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  justify-content: center;
+  margin-top: 12px;
+}
+
+.cropper-panel {
+  flex: 1;
+  min-width: 0;
+  max-width: 60%;
+}
+
+.preview-panel {
+  flex: 0 0 300px;
+  text-align: center;
+}
+
+.preview-panel h4 {
+  margin: 0 0 8px;
+  font-size: 13px;
+  color: #666;
+}
+
+.preview-panel img {
+  max-width: 100%;
+  max-height: 300px;
+  object-fit: contain;
+}
+
+.controls {
+  margin: 12px 0;
+}
+
+.ratio-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.ratio-buttons button {
+  padding: 6px 14px;
+  border: 1px solid #999;
+  background: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.ratio-buttons button.active {
+  background: #333;
+  color: #fff;
+  border-color: #333;
+}
+
+.dimension-inputs {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.dimension-inputs label {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 13px;
+}
+
+.dimension-inputs input {
+  width: 64px;
+  padding: 4px 6px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 13px;
+  text-align: center;
+}
+
+.dim-separator {
+  font-size: 13px;
+  color: #666;
+}
+
+.reset-btn {
+  padding: 4px 12px;
+  border: 1px solid #999;
+  background: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+  margin-left: 4px;
+}
+
+.reset-btn:hover {
+  background: #eee;
+}
+
+.lock-row {
+  display: flex;
+  justify-content: center;
+  margin-top: 8px;
+}
+
+.lock-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.dimension-inputs input:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
